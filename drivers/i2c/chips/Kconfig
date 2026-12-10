@@ -1,0 +1,34 @@
+#
+# Miscellaneous I2C chip drivers configuration
+#
+# *** DEPRECATED! Do not add new entries! See Makefile ***
+#
+
+menu "Miscellaneous I2C Chip support"
+
+config SENSORS_ONLY_BMA250
+	tristate "BMA250 acceleration sensor support"
+	depends on I2C=y
+	help
+	  BMA250 ONLY G-sensor Driver implemented by HTC.
+
+config SENSORS_ONLY_BMA250E
+	tristate "BMA250E acceleration sensor support"
+	depends on I2C=y
+	help
+	  BMA250E ONLY G-sensor Driver implemented by HTC.
+
+config INPUT_CAPELLA_CM3628
+	tristate "CM3628 proximity and light sensor"
+	help
+	  Say Y here to enable the CM3628 Short Distance Proximity
+	  Sensor with Ambient Light Sensor.
+
+config INPUT_CAPELLA_CM36282
+	tristate "CM36282 proximity and light sensor"
+	help
+	  Say Y here to enable the CM36282 Short Distance Proximity
+	  Sensor with Ambient Light Sensor.
+
+
+endmenu
